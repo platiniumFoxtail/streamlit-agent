@@ -1,0 +1,526 @@
+{
+  "report_metadata": {
+    "title": "AI Community Support Navigator Report",
+    "generated_at": "2026-07-06T20:07:01.338582",
+    "version": "1.0.0",
+    "total_recommendations": 20
+  },
+  "query": {
+    "original_request": "💼 \"I lost my job and need food and rent assistance in Chicago\"",
+    "city": "Chicago",
+    "categories": [
+      "Employment",
+      "Financial Assistance",
+      "Food Bank"
+    ],
+    "urgency": "medium",
+    "is_emergency": false,
+    "needs": [
+      "food assistance",
+      "financial help",
+      "employment support"
+    ]
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": 121,
+      "name": "Chicago Workforce Development Center",
+      "category": "Employment",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "9707 Michigan Ave, Chicago, IL 60637",
+      "phone": "(602) 810-1046",
+      "email": "info@chicagoworkforcedeve.org",
+      "website": "https://www.workforcedevchicago.org",
+      "match_score": 75,
+      "services": [
+        "Resume writing workshops",
+        "Interview preparation",
+        "Job placement assistance"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 75/100). As a Employment organization, it directly addresses your primary need. Located in Chicago, making it easily accessible to you. Key services include: Job placement assistance. Eligibility: Unemployed or underemployed adults. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (602) 810-1046 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 8:30 AM - 5:30 PM; Saturday: 9:00 AM - 1:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 2,
+      "id": 122,
+      "name": "Chicago Career Pathways",
+      "category": "Employment",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "8950 State Street, Chicago, IL 60642",
+      "phone": "(212) 334-1243",
+      "email": "info@chicagocareerpathway.org",
+      "website": "https://www.careerpathwayschicago.org",
+      "match_score": 70,
+      "services": [
+        "Vocational training",
+        "Certification programs",
+        "Apprenticeships"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 70/100). As a Employment organization, it directly addresses your primary need. Located in Chicago, making it easily accessible to you. Key services include: Apprenticeships. Eligibility: Dislocated workers and laid-off employees. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (212) 334-1243 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Thursday: 9:00 AM - 8:00 PM; Friday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": 123,
+      "name": "JobLink Chicago",
+      "category": "Employment",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "5404 Clark Street, Chicago, IL 60612",
+      "phone": "(832) 738-2862",
+      "email": "info@joblinkchicago.org",
+      "website": "https://www.joblinkusachicago.org",
+      "match_score": 69,
+      "services": [
+        "Career counseling",
+        "Skills assessment",
+        "Job fairs"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 69/100). As a Employment organization, it directly addresses your primary need. Located in Chicago, making it easily accessible to you. Key services include: Job fairs. Eligibility: Youth ages 16-24 seeking first employment. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (832) 738-2862 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 4,
+      "id": 124,
+      "name": "Chicago Employment Solutions",
+      "category": "Employment",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "6031 Halsted Street, Chicago, IL 60675",
+      "phone": "(619) 829-1710",
+      "email": "info@chicagoemploymentsol.org",
+      "website": "https://www.employmentsolutionschicago.org",
+      "match_score": 69,
+      "services": [
+        "Computer literacy classes",
+        "ESL for the workplace",
+        "Financial literacy"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 69/100). As a Employment organization, it directly addresses your primary need. Located in Chicago, making it easily accessible to you. Key services include: Financial literacy. Eligibility: Formerly incarcerated individuals. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (619) 829-1710 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Tuesday-Saturday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 5,
+      "id": 125,
+      "name": "WorkForce One Chicago",
+      "category": "Employment",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "610 Ashland Ave, Chicago, IL 60617",
+      "phone": "(832) 902-2768",
+      "email": "info@workforceonechicago.org",
+      "website": "https://www.workforceonechicago.org",
+      "match_score": 69,
+      "services": [
+        "Entrepreneurship training",
+        "Small business mentoring",
+        "Microloans"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 69/100). As a Employment organization, it directly addresses your primary need. Located in Chicago, making it easily accessible to you. Key services include: Entrepreneurship training, Small business mentoring, Microloans. Eligibility: Veterans transitioning to civilian careers. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (832) 902-2768 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: 24/7 Emergency Services Available",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 6,
+      "id": 143,
+      "name": "Economic Hope Chicago",
+      "category": "Financial Assistance",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "4086 Clark Street, Chicago, IL 60665",
+      "phone": "(773) 517-6562",
+      "email": "info@economichopechicago.org",
+      "website": "https://www.economichopechicago.org",
+      "match_score": 66,
+      "services": [
+        "Savings programs (IDA)",
+        "Credit repair counseling",
+        "Debt management"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Financial Assistance, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Savings programs (IDA), Credit repair counseling, Debt management. Eligibility: Low-to-moderate income households. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (773) 517-6562 to schedule an appointment or ask about availability.",
+        "Bring recent pay stubs, bills, and bank statements. Ask about all available assistance programs.",
+        "Operating hours: Monday-Friday: 7:00 AM - 7:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 7,
+      "id": 141,
+      "name": "Chicago Financial Empowerment Center",
+      "category": "Financial Assistance",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "7632 Michigan Ave, Chicago, IL 60619",
+      "phone": "(469) 614-7843",
+      "email": "info@chicagofinancialempo.org",
+      "website": "https://www.financialpowerchicago.org",
+      "match_score": 65,
+      "services": [
+        "Rent and utility assistance",
+        "Emergency financial aid",
+        "Budget counseling"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 65/100). As a Financial Assistance, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Rent and utility assistance, Emergency financial aid. Eligibility: Individuals below 200% federal poverty level. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (469) 614-7843 to schedule an appointment or ask about availability.",
+        "Bring recent pay stubs, bills, and bank statements. Ask about all available assistance programs.",
+        "Operating hours: Monday-Friday: 8:30 AM - 5:30 PM; Saturday: 9:00 AM - 1:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 8,
+      "id": 142,
+      "name": "Chicago Community Action Agency",
+      "category": "Financial Assistance",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "441 State Street, Chicago, IL 60651",
+      "phone": "(480) 906-6928",
+      "email": "info@chicagocommunityacti.org",
+      "website": "https://www.communityactionchicago.org",
+      "match_score": 65,
+      "services": [
+        "Tax preparation (VITA)",
+        "Earned Income Credit help",
+        "Financial coaching"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 65/100). As a Financial Assistance, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Earned Income Credit help, Financial coaching. Eligibility: Families facing financial hardship. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (480) 906-6928 to schedule an appointment or ask about availability.",
+        "Bring recent pay stubs, bills, and bank statements. Ask about all available assistance programs.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 9,
+      "id": 144,
+      "name": "Chicago Financial Wellness Hub",
+      "category": "Financial Assistance",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "1351 Halsted Street, Chicago, IL 60675",
+      "phone": "(210) 994-6724",
+      "email": "info@chicagofinancialwell.org",
+      "website": "https://www.financialwellnesschicago.org",
+      "match_score": 64,
+      "services": [
+        "Benefits screening",
+        "Public assistance applications",
+        "Insurance navigation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 64/100). As a Financial Assistance, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Public assistance applications. Eligibility: Individuals with tax filing needs earning under $60,000. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (210) 994-6724 to schedule an appointment or ask about availability.",
+        "Bring recent pay stubs, bills, and bank statements. Ask about all available assistance programs.",
+        "Operating hours: Monday-Thursday: 9:00 AM - 8:00 PM; Friday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 10,
+      "id": 145,
+      "name": "Prosperity Partners Chicago",
+      "category": "Financial Assistance",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "1784 Ashland Ave, Chicago, IL 60628",
+      "phone": "(602) 978-2234",
+      "email": "info@prosperitypartnersch.org",
+      "website": "https://www.prosperitypartnerschicago.org",
+      "match_score": 64,
+      "services": [
+        "Foreclosure prevention",
+        "Homebuyer education",
+        "Student loan guidance"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 64/100). As a Financial Assistance, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Foreclosure prevention, Homebuyer education, Student loan guidance. Eligibility: First-time homebuyers needing education. Strongest match factors: category relevance and location proximity.",
+      "next_steps": [
+        "Call (602) 978-2234 to schedule an appointment or ask about availability.",
+        "Bring recent pay stubs, bills, and bank statements. Ask about all available assistance programs.",
+        "Operating hours: Monday-Saturday: 8:00 AM - 4:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 11,
+      "id": 104,
+      "name": "Chicago Meals on Wheels Center",
+      "category": "Food Bank",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "7156 Halsted Street, Chicago, IL 60628",
+      "phone": "(215) 374-3868",
+      "email": "info@chicagomealsonwheels.org",
+      "website": "https://www.foodpantrychicago.org",
+      "match_score": 60,
+      "services": [
+        "Fresh produce distribution",
+        "Baby formula and diapers",
+        "Pet food assistance"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 60/100). As a Food Bank, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Pet food assistance. Open to all community members — no barriers to access. Strongest match factors: location proximity and category relevance.",
+      "next_steps": [
+        "Call (215) 374-3868 to schedule an appointment or ask about availability.",
+        "Bring a valid ID and proof of address if available. Ask about weekly distribution schedules.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 12,
+      "id": 101,
+      "name": "Chicago Community Food Bank",
+      "category": "Food Bank",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "6612 Michigan Ave, Chicago, IL 60693",
+      "phone": "(858) 589-6188",
+      "email": "info@chicagocommunityfood.org",
+      "website": "https://www.feedingfamilieschicago.org",
+      "match_score": 57,
+      "services": [
+        "Grocery distribution",
+        "Emergency food boxes",
+        "Nutrition education"
+      ],
+      "reasoning": "This is a good potential match (score: 57/100). As a Food Bank, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Emergency food boxes. Open to all community members — no barriers to access. Strongest match factors: location proximity and category relevance.",
+      "next_steps": [
+        "Call (858) 589-6188 to schedule an appointment or ask about availability.",
+        "Bring a valid ID and proof of address if available. Ask about weekly distribution schedules.",
+        "Operating hours: 24/7 Emergency Services Available",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 13,
+      "id": 21,
+      "name": "New York Workforce Development Center",
+      "category": "Employment",
+      "city": "New York",
+      "state": "NY",
+      "address": "8523 Broadway, New York, NY 10040",
+      "phone": "(858) 335-8744",
+      "email": "info@newyorkworkforcedeve.org",
+      "website": "https://www.workforcedevnewyork.org",
+      "match_score": 57,
+      "services": [
+        "Resume writing workshops",
+        "Interview preparation",
+        "Job placement assistance"
+      ],
+      "reasoning": "This is a good potential match (score: 57/100). As a Employment organization, it directly addresses your primary need. Key services include: Job placement assistance. Eligibility: Unemployed or underemployed adults. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (858) 335-8744 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 7:00 AM - 7:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 14,
+      "id": 71,
+      "name": "Los Angeles Workforce Development Center",
+      "category": "Employment",
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "4681 Wilshire Blvd, Los Angeles, CA 90086",
+      "phone": "(212) 729-4130",
+      "email": "info@losangelesworkforced.org",
+      "website": "https://www.workforcedevlosangeles.org",
+      "match_score": 57,
+      "services": [
+        "Resume writing workshops",
+        "Interview preparation",
+        "Job placement assistance"
+      ],
+      "reasoning": "This is a good potential match (score: 57/100). As a Employment organization, it directly addresses your primary need. Key services include: Job placement assistance. Eligibility: Unemployed or underemployed adults. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (212) 729-4130 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 15,
+      "id": 103,
+      "name": "Feeding Families of Chicago",
+      "category": "Food Bank",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "7369 Clark Street, Chicago, IL 60631",
+      "phone": "(213) 532-1919",
+      "email": "info@feedingfamiliesofchi.org",
+      "website": "https://www.nourishcenterchicago.org",
+      "match_score": 55,
+      "services": [
+        "Daily meal service",
+        "Food delivery for homebound",
+        "Holiday food baskets"
+      ],
+      "reasoning": "This is a good potential match (score: 55/100). As a Food Bank, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Food delivery for homebound, Holiday food baskets. Eligibility: Residents of the service area with valid ID. Strongest match factors: location proximity and category relevance.",
+      "next_steps": [
+        "Call (213) 532-1919 to schedule an appointment or ask about availability.",
+        "Bring a valid ID and proof of address if available. Ask about weekly distribution schedules.",
+        "Operating hours: Monday-Friday: 8:30 AM - 5:30 PM; Saturday: 9:00 AM - 1:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 16,
+      "id": 102,
+      "name": "Chicago Harvest Food Pantry",
+      "category": "Food Bank",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "1221 State Street, Chicago, IL 60640",
+      "phone": "(619) 964-2480",
+      "email": "info@chicagoharvestfoodpa.org",
+      "website": "https://www.communityharvestchicago.org",
+      "match_score": 54,
+      "services": [
+        "Weekly food pantry",
+        "SNAP application assistance",
+        "Cooking classes"
+      ],
+      "reasoning": "This is a good potential match (score: 54/100). As a Food Bank, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Weekly food pantry, SNAP application assistance. Eligibility: Income below 200% federal poverty level. Strongest match factors: location proximity and category relevance.",
+      "next_steps": [
+        "Call (619) 964-2480 to schedule an appointment or ask about availability.",
+        "Bring a valid ID and proof of address if available. Ask about weekly distribution schedules.",
+        "Operating hours: Monday-Friday: 10:00 AM - 6:00 PM; Saturday: 10:00 AM - 2:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 17,
+      "id": 105,
+      "name": "Nourish Chicago Food Distribution",
+      "category": "Food Bank",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "4045 Ashland Ave, Chicago, IL 60673",
+      "phone": "(480) 853-5161",
+      "email": "info@nourishchicagofooddi.org",
+      "website": "https://www.mealsharechicago.org",
+      "match_score": 52,
+      "services": [
+        "Mobile food pantry",
+        "Community garden access",
+        "Dietary consultation"
+      ],
+      "reasoning": "This is a good potential match (score: 52/100). As a Food Bank, it provides relevant supplementary support. Located in Chicago, making it easily accessible to you. Key services include: Mobile food pantry. Eligibility: Families with children under 18. Strongest match factors: location proximity and category relevance.",
+      "next_steps": [
+        "Call (480) 853-5161 to schedule an appointment or ask about availability.",
+        "Bring a valid ID and proof of address if available. Ask about weekly distribution schedules.",
+        "Operating hours: 24/7 Emergency Services Available",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 18,
+      "id": 72,
+      "name": "Los Angeles Career Pathways",
+      "category": "Employment",
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "8104 Sunset Blvd, Los Angeles, CA 90081",
+      "phone": "(267) 658-1282",
+      "email": "info@losangelescareerpath.org",
+      "website": "https://www.careerpathwayslosangeles.org",
+      "match_score": 52,
+      "services": [
+        "Vocational training",
+        "Certification programs",
+        "Apprenticeships"
+      ],
+      "reasoning": "This is a good potential match (score: 52/100). As a Employment organization, it directly addresses your primary need. Key services include: Apprenticeships. Eligibility: Dislocated workers and laid-off employees. Strongest match factors: category relevance and accessibility features.",
+      "next_steps": [
+        "Call (267) 658-1282 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 19,
+      "id": 324,
+      "name": "San Antonio Employment Solutions",
+      "category": "Employment",
+      "city": "San Antonio",
+      "state": "TX",
+      "address": "4503 Market Street, San Antonio, TX 78225",
+      "phone": "(832) 478-9582",
+      "email": "info@sanantonioemployment.org",
+      "website": "https://www.employmentsolutionssanantonio.org",
+      "match_score": 51,
+      "services": [
+        "Computer literacy classes",
+        "ESL for the workplace",
+        "Financial literacy"
+      ],
+      "reasoning": "This is a good potential match (score: 51/100). As a Employment organization, it directly addresses your primary need. Key services include: Financial literacy. Eligibility: Formerly incarcerated individuals. Strongest match factors: category relevance and accessibility features.",
+      "next_steps": [
+        "Call (832) 478-9582 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 20,
+      "id": 374,
+      "name": "San Diego Employment Solutions",
+      "category": "Employment",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "9215 University Ave, San Diego, CA 92160",
+      "phone": "(726) 669-1202",
+      "email": "info@sandiegoemploymentso.org",
+      "website": "https://www.employmentsolutionssandiego.org",
+      "match_score": 51,
+      "services": [
+        "Computer literacy classes",
+        "ESL for the workplace",
+        "Financial literacy"
+      ],
+      "reasoning": "This is a good potential match (score: 51/100). As a Employment organization, it directly addresses your primary need. Key services include: Financial literacy. Eligibility: Formerly incarcerated individuals. Strongest match factors: category relevance and accessibility features.",
+      "next_steps": [
+        "Call (726) 669-1202 to schedule an appointment or ask about availability.",
+        "Bring an updated resume if you have one. Ask about upcoming job fairs and training programs.",
+        "Operating hours: Monday-Friday: 8:00 AM - 6:00 PM; Saturday-Sunday: 9:00 AM - 3:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    }
+  ]
+}

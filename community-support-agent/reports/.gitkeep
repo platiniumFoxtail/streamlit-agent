@@ -1,0 +1,3 @@
+# This directory stores generated reports (Markdown, CSV, JSON).
+# Reports are created by the Report Agent via MCP tools.
+# This file ensures the directory exists in version control.

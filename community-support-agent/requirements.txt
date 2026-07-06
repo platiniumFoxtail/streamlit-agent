@@ -1,0 +1,23 @@
+# AI Community Support Navigator - Dependencies
+# All packages work fully offline - no API keys required
+
+# Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Frontend
+streamlit==1.41.1
+
+# MCP Server
+fastmcp==2.3.4
+
+# Data Processing
+pandas==2.2.3
+
+# HTTP Client (for internal API calls only)
+requests==2.32.3
+httpx==0.28.1
+
+# Utilities
+python-dateutil==2.9.0
+pydantic==2.10.4

@@ -1,0 +1,522 @@
+{
+  "report_metadata": {
+    "title": "AI Community Support Navigator Report",
+    "generated_at": "2026-07-06T15:51:09.407614",
+    "version": "1.0.0",
+    "total_recommendations": 20
+  },
+  "query": {
+    "original_request": "Mental health counseling in New York",
+    "city": "New York",
+    "categories": [
+      "Mental Health"
+    ],
+    "urgency": "low",
+    "is_emergency": false,
+    "needs": [
+      "mental health services"
+    ]
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": 11,
+      "name": "New York Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "New York",
+      "state": "NY",
+      "address": "6643 Broadway, New York, NY 10056",
+      "phone": "(726) 705-2489",
+      "email": "info@newyorkbehavioralhea.org",
+      "website": "https://www.behavioralhealthnewyork.org",
+      "match_score": 86,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is an excellent match for your needs (score: 86/100). As a Mental Health organization, it directly addresses your primary need. Located in New York, making it easily accessible to you. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (726) 705-2489 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 2,
+      "id": 12,
+      "name": "New York Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "New York",
+      "state": "NY",
+      "address": "2721 5th Avenue, New York, NY 10097",
+      "phone": "(773) 810-8668",
+      "email": "info@newyorkcounselingand.org",
+      "website": "https://www.wellnesscenternewyork.org",
+      "match_score": 81,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is an excellent match for your needs (score: 81/100). As a Mental Health organization, it directly addresses your primary need. Located in New York, making it easily accessible to you. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (773) 810-8668 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Tuesday-Saturday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": 15,
+      "name": "Serenity Wellness Center New York",
+      "category": "Mental Health",
+      "city": "New York",
+      "state": "NY",
+      "address": "8417 Park Avenue, New York, NY 10087",
+      "phone": "(215) 752-9689",
+      "email": "info@serenitywellnesscent.org",
+      "website": "https://www.serenitywellnewyork.org",
+      "match_score": 79,
+      "services": [
+        "Stress management workshops",
+        "Mindfulness programs",
+        "Peer support groups"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 79/100). As a Mental Health organization, it directly addresses your primary need. Located in New York, making it easily accessible to you. Key services include: Stress management workshops, Mindfulness programs, Peer support groups. Eligibility: Veterans and active military personnel. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (215) 752-9689 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 4,
+      "id": 13,
+      "name": "MindBridge New York",
+      "category": "Mental Health",
+      "city": "New York",
+      "state": "NY",
+      "address": "288 Madison Avenue, New York, NY 10097",
+      "phone": "(858) 968-5371",
+      "email": "info@mindbridgenewyork.org",
+      "website": "https://www.mindbridgenewyork.org",
+      "match_score": 76,
+      "services": [
+        "Family counseling",
+        "Child psychology",
+        "ADHD assessment"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 76/100). As a Mental Health organization, it directly addresses your primary need. Located in New York, making it easily accessible to you. Key services include: Family counseling. Eligibility: Adults 18+ with mental health concerns. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (858) 968-5371 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Thursday: 9:00 AM - 8:00 PM; Friday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 5,
+      "id": 14,
+      "name": "New York Community Mental Health",
+      "category": "Mental Health",
+      "city": "New York",
+      "state": "NY",
+      "address": "7223 Lexington Ave, New York, NY 10030",
+      "phone": "(214) 712-3927",
+      "email": "info@newyorkcommunityment.org",
+      "website": "https://www.mentalhealthcommunitynewyork.org",
+      "match_score": 76,
+      "services": [
+        "Substance abuse treatment",
+        "Dual diagnosis program",
+        "Recovery support"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 76/100). As a Mental Health organization, it directly addresses your primary need. Located in New York, making it easily accessible to you. Key services include: Substance abuse treatment, Dual diagnosis program, Recovery support. Eligibility: Children and adolescents with referral. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (214) 712-3927 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Tuesday-Saturday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 6,
+      "id": 111,
+      "name": "Chicago Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "5452 Michigan Ave, Chicago, IL 60663",
+      "phone": "(858) 574-9697",
+      "email": "info@chicagobehavioralhea.org",
+      "website": "https://www.behavioralhealthchicago.org",
+      "match_score": 66,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (858) 574-9697 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Tuesday-Saturday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 7,
+      "id": 161,
+      "name": "Houston Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Houston",
+      "state": "TX",
+      "address": "6959 Main Street, Houston, TX 77030",
+      "phone": "(602) 456-1854",
+      "email": "info@houstonbehavioralhea.org",
+      "website": "https://www.behavioralhealthhouston.org",
+      "match_score": 66,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (602) 456-1854 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: 24/7 Emergency Services Available",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 8,
+      "id": 261,
+      "name": "Philadelphia Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Philadelphia",
+      "state": "PA",
+      "address": "7209 Market Street, Philadelphia, PA 19192",
+      "phone": "(713) 740-1697",
+      "email": "info@philadelphiabehavior.org",
+      "website": "https://www.behavioralhealthphiladelphia.org",
+      "match_score": 66,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (713) 740-1697 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 7:00 AM - 7:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 9,
+      "id": 311,
+      "name": "San Antonio Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "San Antonio",
+      "state": "TX",
+      "address": "3851 Broadway Street, San Antonio, TX 78259",
+      "phone": "(713) 520-7022",
+      "email": "info@sanantoniobehavioral.org",
+      "website": "https://www.behavioralhealthsanantonio.org",
+      "match_score": 66,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (713) 520-7022 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:30 AM - 5:30 PM; Saturday: 9:00 AM - 1:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 10,
+      "id": 361,
+      "name": "San Diego Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "6883 Broadway, San Diego, CA 92173",
+      "phone": "(773) 303-8855",
+      "email": "info@sandiegobehavioralhe.org",
+      "website": "https://www.behavioralhealthsandiego.org",
+      "match_score": 66,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 66/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (773) 303-8855 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:00 AM - 6:00 PM; Saturday-Sunday: 9:00 AM - 3:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 11,
+      "id": 61,
+      "name": "Los Angeles Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "923 Wilshire Blvd, Los Angeles, CA 90043",
+      "phone": "(718) 545-7211",
+      "email": "info@losangelesbehavioral.org",
+      "website": "https://www.behavioralhealthlosangeles.org",
+      "match_score": 65,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 65/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (718) 545-7211 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:30 AM - 5:30 PM; Saturday: 9:00 AM - 1:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 12,
+      "id": 211,
+      "name": "Phoenix Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Phoenix",
+      "state": "AZ",
+      "address": "9289 Central Ave, Phoenix, AZ 85051",
+      "phone": "(773) 521-3837",
+      "email": "info@phoenixbehavioralhea.org",
+      "website": "https://www.behavioralhealthphoenix.org",
+      "match_score": 65,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 65/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (773) 521-3837 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: 24/7 Emergency Services Available",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 13,
+      "id": 411,
+      "name": "Dallas Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "Dallas",
+      "state": "TX",
+      "address": "1909 Main Street, Dallas, TX 75283",
+      "phone": "(312) 998-9383",
+      "email": "info@dallasbehavioralheal.org",
+      "website": "https://www.behavioralhealthdallas.org",
+      "match_score": 64,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 64/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (312) 998-9383 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 14,
+      "id": 461,
+      "name": "San Jose Behavioral Health Center",
+      "category": "Mental Health",
+      "city": "San Jose",
+      "state": "CA",
+      "address": "5108 First Street, San Jose, CA 95198",
+      "phone": "(323) 523-8017",
+      "email": "info@sanjosebehavioralhea.org",
+      "website": "https://www.behavioralhealthsanjose.org",
+      "match_score": 62,
+      "services": [
+        "Individual therapy",
+        "Group counseling",
+        "Psychiatric evaluation"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 62/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Group counseling. Open to all community members — no barriers to access. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (323) 523-8017 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Saturday: 8:00 AM - 4:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 15,
+      "id": 112,
+      "name": "Chicago Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "4310 State Street, Chicago, IL 60671",
+      "phone": "(718) 317-8673",
+      "email": "info@chicagocounselingand.org",
+      "website": "https://www.wellnesscenterchicago.org",
+      "match_score": 60,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 60/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (718) 317-8673 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 16,
+      "id": 162,
+      "name": "Houston Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "Houston",
+      "state": "TX",
+      "address": "1780 Westheimer Road, Houston, TX 77076",
+      "phone": "(215) 479-8361",
+      "email": "info@houstoncounselingand.org",
+      "website": "https://www.wellnesscenterhouston.org",
+      "match_score": 60,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 60/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (215) 479-8361 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Tuesday-Saturday: 9:00 AM - 5:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 17,
+      "id": 312,
+      "name": "San Antonio Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "San Antonio",
+      "state": "TX",
+      "address": "2281 Commerce Street, San Antonio, TX 78292",
+      "phone": "(726) 776-1138",
+      "email": "info@sanantoniocounseling.org",
+      "website": "https://www.wellnesscentersanantonio.org",
+      "match_score": 60,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a strong match for your needs (score: 60/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (726) 776-1138 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 8:00 AM - 6:00 PM; Saturday-Sunday: 9:00 AM - 3:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 18,
+      "id": 212,
+      "name": "Phoenix Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "Phoenix",
+      "state": "AZ",
+      "address": "9050 Camelback Road, Phoenix, AZ 85055",
+      "phone": "(214) 824-8932",
+      "email": "info@phoenixcounselingand.org",
+      "website": "https://www.wellnesscenterphoenix.org",
+      "match_score": 59,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a good potential match (score: 59/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (214) 824-8932 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 7:00 AM - 7:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 19,
+      "id": 262,
+      "name": "Philadelphia Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "Philadelphia",
+      "state": "PA",
+      "address": "7890 Broad Street, Philadelphia, PA 19144",
+      "phone": "(214) 756-1539",
+      "email": "info@philadelphiacounseli.org",
+      "website": "https://www.wellnesscenterphiladelphia.org",
+      "match_score": 59,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a good potential match (score: 59/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (214) 756-1539 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Saturday: 8:00 AM - 4:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    },
+    {
+      "rank": 20,
+      "id": 362,
+      "name": "San Diego Counseling & Wellness",
+      "category": "Mental Health",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "7493 Market Street, San Diego, CA 92119",
+      "phone": "(212) 526-5278",
+      "email": "info@sandiegocounselingan.org",
+      "website": "https://www.wellnesscentersandiego.org",
+      "match_score": 58,
+      "services": [
+        "Crisis intervention",
+        "Suicide prevention hotline",
+        "Trauma therapy"
+      ],
+      "reasoning": "This is a good potential match (score: 58/100). As a Mental Health organization, it directly addresses your primary need. Key services include: Crisis intervention, Suicide prevention hotline, Trauma therapy. Eligibility: Medicaid and uninsured patients accepted. Strongest match factors: category relevance and service alignment.",
+      "next_steps": [
+        "Call (212) 526-5278 to schedule an appointment or ask about availability.",
+        "Ask about sliding scale fees and insurance options. First appointments may take 1-2 weeks to schedule.",
+        "Operating hours: Monday-Friday: 9:00 AM - 6:00 PM",
+        "Ask the organization about any additional community resources they can connect you with."
+      ]
+    }
+  ]
+}
